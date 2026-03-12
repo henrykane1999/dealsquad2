@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/api/chat", "destination": "/api/chat" },
+    { "source": "/api/squad", "destination": "/api/squad" },
+    { "source": "/api/deal", "destination": "/api/deal" },
+    { "source": "/api/health", "destination": "/api/health" },
+    { "source": "/go", "destination": "/api/go" }
+  ]
+}
